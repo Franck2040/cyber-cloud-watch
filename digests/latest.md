@@ -1,5 +1,7 @@
-# Journal Cyber & Cloud (2026-11-28 00:37 UTC)
+# Journal Cyber & Cloud (2026-11-28 14:25 UTC)
 
-Mode : `cloud` | Sujets retenus : **0**
+Mode : `all` | Sujets retenus : **1**
 
-Aucune nouvelle alerte ou actu majeure sur cette fenêtre.
+| Niveau | Type | Source | Sujet | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| **ACTU** | news | The Hacker News | [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html) | 2026-11-28 08:08 UTC |
