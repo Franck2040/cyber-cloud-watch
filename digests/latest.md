@@ -1,9 +1,8 @@
-# Journal Cyber & Cloud (2026-11-28 22:41 UTC)
+# Journal Cyber & Cloud (2026-11-29 14:27 UTC)
 
-Mode : `all` | Sujets retenus : **3**
+Mode : `all` | Sujets retenus : **2**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU CLÉ** | news | BleepingComputer | [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/) | 2026-11-28 17:45 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/) | 2026-11-28 15:32 UTC |
-| **HAUTE** | cloud | Cloudflare Status | [Panne Cloudflare Status (monitoring) : Elevated error rates on subset of R2 requests](https://www.cloudflarestatus.com/incidents/l6xx47tc04v3) | 2026-11-28 22:37 UTC |
+| **ACTU** | news | IT-Connect | [Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !](https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/) | 2026-11-29 13:15 UTC |
+| **ACTU** | news | BleepingComputer | [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/) | 2026-11-29 14:20 UTC |
