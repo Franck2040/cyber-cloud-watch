@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-11-29T14:27:23Z",
-  "count": 280,
+  "last_run_utc": "2026-11-29T22:59:39Z",
+  "count": 281,
   "seen_ids": [
     "certfr-avis-b3619da91f086d7f",
     "cisa-kev-0f9d79c9d82bd432",
@@ -281,6 +281,7 @@
     "bleepingcomputer-31a623689342a3ed",
     "cloudflare-status-818c85b68d5f449b",
     "it-connect-secu-3bb65967048f1e1f",
-    "bleepingcomputer-09ae941d829a19df"
+    "bleepingcomputer-09ae941d829a19df",
+    "bleepingcomputer-78c484bed9081228"
   ]
 }

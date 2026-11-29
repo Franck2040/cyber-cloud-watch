@@ -1,8 +1,7 @@
-# Journal Cyber & Cloud (2026-11-29 14:27 UTC)
+# Journal Cyber & Cloud (2026-11-29 22:59 UTC)
 
-Mode : `all` | Sujets retenus : **2**
+Mode : `all` | Sujets retenus : **1**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU** | news | IT-Connect | [Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !](https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/) | 2026-11-29 13:15 UTC |
-| **ACTU** | news | BleepingComputer | [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/) | 2026-11-29 14:20 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/) | 2026-11-29 15:16 UTC |
