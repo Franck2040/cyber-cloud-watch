@@ -1,16 +1,19 @@
-# Journal Cyber & Cloud (2026-12-02 14:19 UTC)
+# Journal Cyber & Cloud (2026-12-03 05:25 UTC)
 
-Mode : `all` | Sujets retenus : **10**
+Mode : `all` | Sujets retenus : **13**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU** | news | IT-Connect | [USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux](https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/) | 2026-12-02 12:26 UTC |
-| **ACTU CLÉ** | news | IT-Connect | [Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné](https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/) | 2026-12-02 08:54 UTC |
-| **ACTU** | news | IT-Connect | [NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance](https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/) | 2026-12-02 06:38 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [WhatsApp blocks logins on iPhones running older iOS versions](https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/) | 2026-12-02 13:05 UTC |
-| **ACTU** | news | BleepingComputer | [HPE warns of hardcoded credentials in Networking COP platform](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/) | 2026-12-02 11:31 UTC |
-| **ACTU** | news | The Hacker News | [Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI](https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html) | 2026-12-02 11:30 UTC |
-| **ACTU** | news | The Hacker News | [New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens](https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html) | 2026-12-02 09:26 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html) | 2026-12-02 06:22 UTC |
-| **ACTU** | news | The Hacker News | [New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners](https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html) | 2026-12-01 09:37 UTC |
-| **ACTU** | news | The Hacker News | [USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html) | 2026-12-01 07:38 UTC |
+| **ACTU CLÉ** | news | IT-Connect | [Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU](https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/) | 2026-12-02 20:27 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Osaic Wealth data breach impacts personal info of 3.3 million people](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/) | 2026-12-02 22:32 UTC |
+| **ACTU** | news | BleepingComputer | [Autonomous AI attack targeted Perplexity to steal cloud credentials](https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/) | 2026-12-02 21:06 UTC |
+| **ACTU** | news | BleepingComputer | [New TZRat Android malware silently livestreams victims’ screens](https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/) | 2026-12-02 20:57 UTC |
+| **ACTU** | news | BleepingComputer | [AI pentest tool used to breach ISP’s Linux servers, steal customer data](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/) | 2026-12-02 19:30 UTC |
+| **ACTU** | news | BleepingComputer | [Foxconn confirms security breach after hackers demand $15 million](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/) | 2026-12-02 19:28 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [pCloud confirms hackers accessed encrypted password vaults](https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/) | 2026-12-02 16:06 UTC |
+| **ACTU CLÉ** | news | The Hacker News | [Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html) | 2026-12-02 15:30 UTC |
+| **ACTU** | news | The Hacker News | [HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html) | 2026-12-02 14:57 UTC |
+| **ACTU CLÉ** | news | The Hacker News | [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html) | 2026-12-02 13:30 UTC |
+| **CRITIQUE** | vuln | CERT-FR Alertes | [Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)](https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/) | 2026-12-02 00:00 UTC |
+| **HAUTE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans Google Chrome (02 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/) | 2026-12-02 00:00 UTC |
+| **HAUTE** | cloud | Cloudflare Status | [Panne Cloudflare Status (monitoring) : Network Performance Issues in Dallas–Fort Worth](https://www.cloudflarestatus.com/incidents/90i6uc320kvj) | 2026-12-02 19:48 UTC |
