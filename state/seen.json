@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-04T22:57:35Z",
-  "count": 375,
+  "last_run_utc": "2026-12-04T23:39:22Z",
+  "count": 390,
   "seen_ids": [
     "certfr-avis-b3619da91f086d7f",
     "cisa-kev-0f9d79c9d82bd432",
@@ -376,6 +376,21 @@
     "thehackernews-82ebead6a2421f56",
     "cisa-kev-cf69b57cb597c25e",
     "cloudflare-status-7d72491c795b28f1",
-    "cloudflare-status-6707186c6a9834b0"
+    "cloudflare-status-6707186c6a9834b0",
+    "it-connect-secu-ac7d32a54a8637bf",
+    "it-connect-secu-97dd31b34e2fe165",
+    "bleepingcomputer-4c58bdf3036721a8",
+    "bleepingcomputer-5a50274392901442",
+    "bleepingcomputer-fd60e1956b456d44",
+    "bleepingcomputer-5a4a464dbcb75d1f",
+    "bleepingcomputer-8e679168381d8e16",
+    "bleepingcomputer-13bc785503f23fcf",
+    "bleepingcomputer-adad836927531d78",
+    "bleepingcomputer-93044cb57d1f11bb",
+    "bleepingcomputer-c8559fccbb9ea030",
+    "thehackernews-1a02497f0fc9b01a",
+    "thehackernews-c2b280a70bb4d7b9",
+    "thehackernews-47b558440f1b43e9",
+    "thehackernews-fe6453813631e9d0"
   ]
 }
