@@ -1,5 +1,7 @@
-# Journal Cyber & Cloud (2026-12-04 06:56 UTC)
+# Journal Cyber & Cloud (2026-12-04 15:41 UTC)
 
-Mode : `cloud` | Sujets retenus : **0**
+Mode : `cloud` | Sujets retenus : **1**
 
-Aucune nouvelle alerte ou actu majeure sur cette fenêtre.
+| Niveau | Type | Source | Sujet | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| **HAUTE** | cloud | Cloudflare Status | [Panne Cloudflare Status (investigating) : R2 performance issues in Canada](https://www.cloudflarestatus.com/incidents/9g6zesv79jq6) | 2026-12-04 15:36 UTC |
