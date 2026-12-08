@@ -1,41 +1,45 @@
-# Cyber & Cloud Watch (v2 · Briefing Oral)
+# Cyber & Cloud Watch
 
-Veille automatisée **Cybersécurité & Pannes Cloud** à **0 €** (sans serveur), propulsée par **GitHub Actions**, livrée en **briefing digeste de 45 secondes sur Telegram** (prêt à raconter à l'oral), avec archivage optionnel **Notion** et digests Markdown dans `digests/`.
+Pipeline automatisé de veille cybersécurité et disponibilité Cloud, écrit en Python 3.12 sans dépendance externe et exécuté via GitHub Actions. Les alertes filtrées sont envoyées sur Telegram, archivées au format Markdown dans `digests/` et optionnellement synchronisées vers Notion.
 
-Conçu et maintenu par **Kenmeugne Calixte** (`Franck2040`).
+Maintenu par **Kenmeugne Calixte** (`Franck2040`).
 
-## Nouveautés v2 (format digeste prêt à raconter)
-- **Actus & attaques réelles** ajoutées : **IT-Connect Sécurité (FR)**, **CERT-FR Menaces & Incidents (CTI)**, **BleepingComputer** et **The Hacker News** (ransomwares, DDoS, fuites de données, cyberattaques).
-- **Regroupement anti-spam** : plusieurs avis `noyau Linux` (Red Hat, Ubuntu, Debian, SUSE) sont fusionnés en **1 seule ligne claire**.
-- **Nettoyage du jargon** : suppression du texte répétitif CISA (`BOD 26-04`) et reformulation directe `Fait / Risque / Réflexe`.
-- **Top 6 équilibré max sur Telegram** (3 Actus/Attaques + 3 Failles/Pannes critiques = 1 seul message court, le reste est archivé dans `digests/latest.md` et Notion).
-- **Mode Journaliste IA (optionnel, 0 €)** : ajoutez une clé gratuite `GEMINI_API_KEY` (Google AI Studio) dans GitHub Secrets pour que chaque briefing soit réécrit en français oral fluide prêt à raconter (avec repli automatique sur le formateur local sans clé).
+## Fonctionnement
 
-## Limite honnête connue : Microsoft 365
-Microsoft ne fournit plus de flux RSS public non authentifié pour Outlook/Teams/Copilot (`status.cloud.microsoft/m365/` est une application JS). En entreprise, brancher l'API **Microsoft Graph Service Health** (`ServiceHealth.Read.All`).
+| Workflow | Fréquence (UTC) | Rôle |
+| :--- | :--- | :--- |
+| `.github/workflows/cyber-watch.yml` | `05:30` et `17:00` chaque jour | Collecte complète (vulnérabilités, actualités cyber, incidents Cloud), dédoublonnage, synthèse et envoi Telegram |
+| `.github/workflows/cloud-outage-watch.yml` | Toutes les 30 min, lun–ven (`07:00–18:30`) | Surveillance rapide des pannes Cloud (Cloudflare, GitHub, Azure) avec alerte immédiate en cas de nouvel incident |
 
-## Guide pas à pas (où cliquer exactement)
+- **Dédoublonnage persistant** : chaque alerte ou CVE publiée est enregistrée dans `state/seen.json` et commitée automatiquement. Les avis redondants (par exemple les bulletins multi-distributions du noyau Linux) sont regroupés.
+- **Synthèse IA avec repli local** : si `GEMINI_API_KEY` est configurée, les résumés sont rédigés en français via l'API Gemini (avec bascule automatique sur plusieurs modèles puis repli local sans clé).
 
-### 1. Secrets Telegram (obligatoire)
-1. Dans **Telegram**, cliquez sur la **barre de recherche en haut**, tapez `@BotFather`, sélectionnez le compte officiel avec la coche bleue, puis cliquez **Démarrer** en bas.
-2. Tapez `/newbot`, envoyez le nom d'affichage puis un identifiant finissant par `bot`, et copiez le token (`TELEGRAM_BOT_TOKEN`).
-3. Cliquez sur le lien `t.me/<votre_bot>` dans le message de confirmation puis cliquez **Démarrer** en bas.
-4. Retournez dans la **barre de recherche en haut de Telegram**, tapez `@userinfobot`, ouvrez le bot portant exactement `@UserInfoBot`, cliquez **Démarrer** et copiez le nombre en face de `Id:` (`TELEGRAM_CHAT_ID`).
-5. Sur GitHub (`Franck2040/cyber-cloud-watch`), cliquez sur l'onglet **Settings** (en haut à droite), puis dans le menu de gauche **Security -> Secrets and variables -> Actions -> bouton vert New repository secret** et créez `TELEGRAM_BOT_TOKEN` et `TELEGRAM_CHAT_ID`.
+## Sources surveillées
 
-### 2. Activer le mode « Journaliste IA » en français oral (optionnel, gratuit)
-1. Ouvrez `https://aistudio.google.com/apikey` dans votre navigateur et connectez-vous avec votre compte Google.
-2. Cliquez sur le bouton **Create API key** puis copiez la clé générée.
-3. Dans GitHub -> **Settings -> Security -> Secrets and variables -> Actions -> New repository secret** :
-   - Name : `GEMINI_API_KEY`
-   - Secret : collez votre clé -> cliquez **Add secret**.
+- **Avis et vulnérabilités** : CERT-FR (Avis, Alertes, CTI), CISA KEV (exploitation active).
+- **Statuts Cloud** : Cloudflare Status, GitHub Status, Azure Status.
+- **Actualités sécurité** : BleepingComputer, The Hacker News, IT-Connect Sécurité.
 
-### 3. Tester immédiatement
-Dans GitHub -> onglet **Actions** (en haut) -> menu gauche **Cyber & Cloud Daily Watch** -> menu déroulant **Run workflow** à droite -> bouton vert **Run workflow**.
+## Structure du dépôt
 
-## Tests locaux
+```text
+config/sources.json    Configuration des flux RSS, API et mots-clés
+src/watch.py           Moteur de collecte, filtrage, synthèse et notification
+digests/               Historique quotidien des veilles en Markdown et latest.md
+state/seen.json        État de dédoublonnage des éléments déjà diffusés
+tests/                 Tests unitaires Python
+docs/configuration.md  Guide détaillé de déploiement et secrets GitHub
+```
+
+## Démarrage rapide
 
 ```bash
 python3 -m unittest discover -s tests -v
 python3 src/watch.py --mode all --dry-run
 ```
+
+Pour configurer vos propres secrets (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `GEMINI_API_KEY`), consultez [docs/configuration.md](docs/configuration.md).
+
+## Limite connue
+
+Microsoft ne fournit plus de flux RSS public non authentifié pour Microsoft 365 (`status.cloud.microsoft/m365/`). En contexte d'entreprise, ce suivi nécessite l'API **Microsoft Graph Service Health** (`ServiceHealth.Read.All`).
