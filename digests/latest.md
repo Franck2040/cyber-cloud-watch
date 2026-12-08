@@ -1,18 +1,19 @@
-# Journal Cyber & Cloud (2026-12-08 05:33 UTC)
+# Journal Cyber & Cloud (2026-12-08 16:59 UTC)
 
-Mode : `all` | Sujets retenus : **12**
+Mode : `all` | Sujets retenus : **13**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU** | news | IT-Connect | [Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille](https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/) | 2026-12-08 05:20 UTC |
-| **ACTU CLÉ** | news | IT-Connect | [Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails](https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/) | 2026-12-07 20:45 UTC |
-| **ACTU** | news | BleepingComputer | [Hackers flood GitHub with fake Windows apps to spread infostealers](https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/) | 2026-12-07 22:32 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/) | 2026-12-07 22:15 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) | 2026-12-07 20:30 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/) | 2026-12-07 18:25 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [CISA warns of Microsoft Azure vulnerability exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/) | 2026-12-07 09:34 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html) | 2026-12-07 17:50 UTC |
-| **CRITIQUE** | vuln | CERT-FR Alertes | [Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)](https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/) | 2026-12-07 00:00 UTC |
-| **CRITIQUE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/) | 2026-12-07 00:00 UTC |
-| **HAUTE** | vuln | CERT-FR Avis | [Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/) | 2026-12-07 00:00 UTC |
-| **CRITIQUE** | vuln | CISA KEV | [Microsoft Exchange Server (CVE-2026-145693) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-145693) | 2026-12-07 |
+| **ACTU CLÉ** | news | IT-Connect | [NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs](https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/) | 2026-12-08 12:26 UTC |
+| **ACTU CLÉ** | news | IT-Connect | [G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware](https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/) | 2026-12-08 08:58 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Nestlé investigates cyberattack claimed by two hacking groups](https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/) | 2026-12-08 16:41 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks](https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/) | 2026-12-08 15:01 UTC |
+| **ACTU** | news | BleepingComputer | [CISA orders feds to mitigate exploited Exchange flaw by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/) | 2026-12-08 11:35 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Australia Post discloses data breach affecting 5 million customers](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/) | 2026-12-08 09:57 UTC |
+| **ACTU** | news | BleepingComputer | [Woolworths shuts down website, online shopping after new breach](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/) | 2026-12-08 08:38 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Fortra revokes all Cobalt Strike license keys after cyberattack](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/) | 2026-12-08 07:36 UTC |
+| **ACTU CLÉ** | news | The Hacker News | [5 AI Attacks of 2026: What to Test on Your Website Now](https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html) | 2026-12-08 11:39 UTC |
+| **ACTU** | news | The Hacker News | [Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html) | 2026-12-08 11:20 UTC |
+| **ACTU** | news | The Hacker News | [CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts](https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html) | 2026-12-08 06:10 UTC |
+| **HAUTE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/) | 2026-12-08 00:00 UTC |
+| **CRITIQUE** | vuln | CERT-FR Avis | [Vulnérabilité dans Microsoft Windows (08 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/) | 2026-12-08 00:00 UTC |
