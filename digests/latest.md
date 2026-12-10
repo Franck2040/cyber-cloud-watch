@@ -1,21 +1,21 @@
-# Journal Cyber & Cloud (2026-12-10 06:34 UTC)
+# Journal Cyber & Cloud (2026-12-10 21:09 UTC)
 
 Mode : `all` | Sujets retenus : **15**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU** | news | IT-Connect | [Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)](https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/) | 2026-12-10 06:00 UTC |
-| **ACTU** | news | BleepingComputer | [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/) | 2026-12-09 23:05 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [Bare metal host Latitude.sh breach led to customer server hacks](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/) | 2026-12-09 20:57 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/) | 2026-12-09 20:11 UTC |
-| **ACTU** | news | The Hacker News | [Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html) | 2026-12-10 06:20 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html) | 2026-12-09 07:04 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html) | 2026-12-09 06:42 UTC |
-| **ACTU** | news | The Hacker News | [Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them](https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html) | 2026-12-09 06:22 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html) | 2026-12-09 06:22 UTC |
-| **CRITIQUE** | vuln | CERT-FR Alertes | [Vulnérabilité dans Microsoft .NET (09 décembre 2026)](https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/) | 2026-12-09 00:00 UTC |
-| **HAUTE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans Google Chrome (09 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/) | 2026-12-09 00:00 UTC |
-| **HAUTE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/) | 2026-12-09 00:00 UTC |
-| **CRITIQUE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/) | 2026-12-09 00:00 UTC |
-| **CRITIQUE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/) | 2026-12-09 00:00 UTC |
-| **CRITIQUE** | vuln | CERT-FR Avis | [Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/) | 2026-12-09 00:00 UTC |
+| **ACTU** | news | IT-Connect | [HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI](https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/) | 2026-12-10 08:54 UTC |
+| **ACTU CLÉ** | news | IT-Connect | [Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID](https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/) | 2026-12-10 07:58 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) | 2026-12-10 20:18 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) | 2026-12-10 19:39 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Threat hunting with Wazuh: Finding threats that evade detection](https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/) | 2026-12-10 17:28 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Fortinet warns of critical FortiManager flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/) | 2026-12-10 17:14 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Nestlé confirms cyberattack impacting customer, partner data](https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/) | 2026-12-10 14:04 UTC |
+| **ACTU** | news | BleepingComputer | [ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix](https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/) | 2026-12-10 12:15 UTC |
+| **ACTU** | news | BleepingComputer | [Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/) | 2026-12-10 10:52 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Cisco warns of new Secure Email Gateway zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/) | 2026-12-10 09:44 UTC |
+| **ACTU** | news | BleepingComputer | [Microsoft confirms Bluetooth issues after December Windows updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/) | 2026-12-10 08:40 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Texas, Maryland confirm cyber incidents as unemployment sites go dark](https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/) | 2026-12-10 08:01 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Critical NemesIIS Microsoft flaw now widely exploited in attacks](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/) | 2026-12-10 07:35 UTC |
+| **ACTU** | news | The Hacker News | [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) | 2026-12-10 18:44 UTC |
+| **ACTU** | news | The Hacker News | [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) | 2026-12-10 18:18 UTC |
