@@ -1,21 +1,21 @@
-# Journal Cyber & Cloud (2026-12-11 08:21 UTC)
+# Journal Cyber & Cloud (2026-12-11 22:13 UTC)
 
 Mode : `all` | Sujets retenus : **15**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU** | news | IT-Connect | [Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié](https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/) | 2026-12-11 07:52 UTC |
-| **ACTU CLÉ** | news | IT-Connect | [IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS](https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/) | 2026-12-11 07:10 UTC |
-| **ACTU** | news | BleepingComputer | [Hackers reportedly breach US Cyber Command, target Pentagon](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/) | 2026-12-11 07:04 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/) | 2026-12-10 23:15 UTC |
-| **ACTU** | news | BleepingComputer | [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) | 2026-12-10 22:37 UTC |
-| **ACTU** | news | BleepingComputer | [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/) | 2026-12-10 21:38 UTC |
-| **ACTU** | news | The Hacker News | [Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html) | 2026-12-11 07:19 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html) | 2026-12-11 07:06 UTC |
-| **ACTU** | news | The Hacker News | [Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html) | 2026-12-11 06:35 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) | 2026-12-11 05:03 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html) | 2026-12-10 18:07 UTC |
-| **ACTU** | news | The Hacker News | [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html) | 2026-12-10 17:43 UTC |
-| **ACTU** | news | The Hacker News | [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html) | 2026-12-10 16:23 UTC |
-| **ACTU** | news | The Hacker News | [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html) | 2026-12-10 14:00 UTC |
-| **ACTU** | news | The Hacker News | [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html) | 2026-12-10 11:19 UTC |
+| **ACTU CLÉ** | news | IT-Connect | [h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache](https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/) | 2026-12-11 14:27 UTC |
+| **ACTU** | news | IT-Connect | [Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement](https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/) | 2026-12-11 08:31 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/) | 2026-12-11 20:16 UTC |
+| **ACTU** | news | BleepingComputer | [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/) | 2026-12-11 19:28 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/) | 2026-12-11 18:20 UTC |
+| **ACTU** | news | BleepingComputer | [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/) | 2026-12-11 17:48 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/) | 2026-12-11 17:09 UTC |
+| **ACTU** | news | BleepingComputer | [Telecom is a Production System: Closing the Enterprise Security Blind Spot](https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/) | 2026-12-11 15:01 UTC |
+| **ACTU** | news | BleepingComputer | [GitHub says hackers breached 4,300 internal repos in May incident](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/) | 2026-12-11 10:58 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/) | 2026-12-11 09:34 UTC |
+| **ACTU** | news | BleepingComputer | [Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/) | 2026-12-11 08:23 UTC |
+| **ACTU CLÉ** | news | The Hacker News | [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) | 2026-12-11 16:41 UTC |
+| **ACTU** | news | The Hacker News | [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html) | 2026-12-11 13:37 UTC |
+| **ACTU** | news | The Hacker News | [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html) | 2026-12-11 12:00 UTC |
+| **ACTU CLÉ** | news | The Hacker News | [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html) | 2026-12-11 09:19 UTC |
