@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-12T20:56:19Z",
-  "count": 574,
+  "last_run_utc": "2026-12-13T06:46:32Z",
+  "count": 579,
   "seen_ids": [
     "certfr-avis-b3619da91f086d7f",
     "cisa-kev-0f9d79c9d82bd432",
@@ -575,6 +575,11 @@
     "cisa-kev-a31e530ef04e3c1b",
     "cisa-kev-1983034dcf06a15f",
     "cisa-kev-38f384a975b0bf2f",
-    "cisa-kev-abf46e7dc7e4f5ec"
+    "cisa-kev-abf46e7dc7e4f5ec",
+    "certfr-avis-e5695aaf95354080",
+    "certfr-avis-78aff96c855b43f3",
+    "certfr-avis-088b0ea158956983",
+    "certfr-avis-64b8b173bb8205c6",
+    "certfr-avis-174548ca094183b7"
   ]
 }
