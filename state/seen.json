@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-18T11:30:21Z",
-  "count": 705,
+  "last_run_utc": "2026-12-18T13:35:07Z",
+  "count": 707,
   "seen_ids": [
     "certfr-avis-b3619da91f086d7f",
     "cisa-kev-0f9d79c9d82bd432",
@@ -706,6 +706,8 @@
     "certfr-alertes-88167b0459caed62",
     "certfr-avis-21fec069123388d0",
     "cisa-kev-50ef9435a223b7c1",
-    "cisa-kev-891ab0be65bc6f86"
+    "cisa-kev-891ab0be65bc6f86",
+    "cloudflare-status-6e01c805c8764790",
+    "cloudflare-status-90d09b4e9bb12df8"
   ]
 }
