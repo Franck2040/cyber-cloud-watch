@@ -1,21 +1,19 @@
-# Journal Cyber & Cloud (2026-12-19 10:55 UTC)
+# Journal Cyber & Cloud (2026-12-19 20:02 UTC)
 
-Mode : `all` | Sujets retenus : **15**
+Mode : `all` | Sujets retenus : **13**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU CLÉ** | news | BleepingComputer | [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/) | 2026-12-18 22:41 UTC |
-| **ACTU** | news | BleepingComputer | [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/) | 2026-12-18 21:11 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) | 2026-12-19 07:23 UTC |
-| **ACTU** | news | The Hacker News | [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) | 2026-12-19 06:49 UTC |
-| **CRITIQUE** | vuln | CISA KEV | [Mitel MiCollab (CVE-2026-146857) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-146857) | 2026-12-18 |
-| **CRITIQUE** | vuln | CISA KEV | [Mitel MiCollab (CVE-2026-155117) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | 2026-12-18 |
-| **CRITIQUE** | vuln | CISA KEV | [Mitel MiCollab (CVE-2026-155111) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | 2026-12-18 |
-| **CRITIQUE** | vuln | CISA KEV | [Mitel MiCollab (CVE-2026-155112) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-155112) | 2026-12-18 |
-| **CRITIQUE** | vuln | CISA KEV | [Ping Identity PingAM (CVE-2026-133146) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | 2026-12-17 |
-| **CRITIQUE** | vuln | CISA KEV | [Veeam Service Provider Console (CVE-2026-58073) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-58073) | 2026-12-16 |
-| **CRITIQUE** | vuln | CISA KEV | [F5 BIG-IP (CVE-2026-41225) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-41225) | 2026-12-16 |
-| **CRITIQUE** | vuln | CISA KEV | [Adobe Experience Manager (CVE-2025-54249) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2025-54249) | 2026-12-16 |
-| **CRITIQUE** | vuln | CISA KEV | [Liferay Portal and DXP (CVE-2025-4576) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2025-4576) | 2026-12-16 |
-| **CRITIQUE** | vuln | CISA KEV | [Grafana (CVE-2025-4123) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2025-4123) | 2026-12-16 |
-| **CRITIQUE** | vuln | CISA KEV | [Liferay Portal and DXP (CVE-2025-4388) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2025-4388) | 2026-12-16 |
+| **ACTU** | news | BleepingComputer | [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) | 2026-12-19 15:26 UTC |
+| **ACTU** | news | BleepingComputer | [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) | 2026-12-19 15:17 UTC |
+| **CRITIQUE** | vuln | CISA KEV | [ADOdb (CVE-2025-46337) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2025-46337) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Apache HTTP Server (CVE-2024-38474) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2024-38474) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Liferay Portal and DXP (CVE-2024-25608) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2024-25608) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Argo Project Argo CD (CVE-2024-37152) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2024-37152) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Apache Tomcat (CVE-2023-45648) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2023-45648) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Zyxel Multiple Firewalls (CVE-2022-0342) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2022-0342) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Fortinet FortiWeb (CVE-2026-142383) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software (CVE-2026-131524) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) | 2026-12-16 |
+| **CRITIQUE** | vuln | CISA KEV | [Microsoft Windows (CVE-2026-145705) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-145705) | 2026-12-16 |
+| **HAUTE** | cloud | Cloudflare Status | [Panne Cloudflare Status (investigating) : Network Performance Issues in São Paulo, Brazil](https://www.cloudflarestatus.com/incidents/1se6byabmz0c) | 2026-12-19 19:35 UTC |
+| **CRITIQUE** | vuln | CERT-FR Avis | [Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)](https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/) | 2026-12-18 00:00 UTC |

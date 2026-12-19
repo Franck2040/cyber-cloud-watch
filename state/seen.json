@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-19T10:55:07Z",
-  "count": 737,
+  "last_run_utc": "2026-12-19T20:02:47Z",
+  "count": 750,
   "seen_ids": [
     "certfr-avis-b3619da91f086d7f",
     "cisa-kev-0f9d79c9d82bd432",
@@ -738,6 +738,19 @@
     "cisa-kev-337aca4a313910bc",
     "cisa-kev-f7cdac2e14cbed16",
     "cisa-kev-6b6d698f820091df",
-    "cisa-kev-3efa878d3436d7bf"
+    "cisa-kev-3efa878d3436d7bf",
+    "bleepingcomputer-6db9e4ae103b40ce",
+    "bleepingcomputer-addee91e3ac7d031",
+    "cisa-kev-f6a6028c3df9671e",
+    "cisa-kev-52adec4918fc3b9c",
+    "cisa-kev-a85743ff2e5c8718",
+    "cisa-kev-86f5f584f3d13aca",
+    "cisa-kev-37fece089ea67f4e",
+    "cisa-kev-feadff1d4b089ac3",
+    "cisa-kev-12b611713ebb2cf7",
+    "cisa-kev-3fc747e6ed7f1f66",
+    "cisa-kev-43c76f9fae2496c1",
+    "cloudflare-status-7e98673126fddb59",
+    "certfr-avis-e595ea21f899183d"
   ]
 }
