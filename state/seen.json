@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-21T13:23:45Z",
-  "count": 759,
+  "last_run_utc": "2026-12-21T16:33:10Z",
+  "count": 760,
   "seen_ids": [
     "certfr-avis-b3619da91f086d7f",
     "cisa-kev-0f9d79c9d82bd432",
@@ -760,6 +760,7 @@
     "thehackernews-8f8bdd02c5230be4",
     "thehackernews-0dc468ee767f82c3",
     "thehackernews-c05ab529b4a2ad81",
-    "thehackernews-69f9aa0aeb546ed3"
+    "thehackernews-69f9aa0aeb546ed3",
+    "cloudflare-status-1e4a94a26340f965"
   ]
 }
