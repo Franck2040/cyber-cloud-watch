@@ -1,7 +1,5 @@
-# Journal Cyber & Cloud (2026-12-21 16:33 UTC)
+# Journal Cyber & Cloud (2026-12-21 23:24 UTC)
 
-Mode : `cloud` | Sujets retenus : **1**
+Mode : `cloud` | Sujets retenus : **0**
 
-| Niveau | Type | Source | Sujet | Date |
-| :--- | :--- | :--- | :--- | :--- |
-| **HAUTE** | cloud | Cloudflare Status | [Panne Cloudflare Status (monitoring) : Increased HTTP Errors in Amsterdam](https://www.cloudflarestatus.com/incidents/afbqfnpw4xve) | 2026-12-21 14:43 UTC |
+Aucune nouvelle alerte ou actu majeure sur cette fenêtre.
