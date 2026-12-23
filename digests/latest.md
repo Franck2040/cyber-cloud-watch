@@ -1,18 +1,18 @@
-# Journal Cyber & Cloud (2026-12-22 21:49 UTC)
+# Journal Cyber & Cloud (2026-12-23 12:33 UTC)
 
 Mode : `all` | Sujets retenus : **12**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU** | news | IT-Connect | [WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages](https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/) | 2026-12-22 19:32 UTC |
-| **ACTU CLÉ** | news | IT-Connect | [OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe](https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/) | 2026-12-22 16:15 UTC |
-| **ACTU CLÉ** | news | IT-Connect | [iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)](https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/) | 2026-12-22 15:30 UTC |
-| **ACTU** | news | BleepingComputer | [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/) | 2026-12-22 21:25 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/) | 2026-12-22 16:32 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/) | 2026-12-22 15:36 UTC |
-| **ACTU** | news | The Hacker News | [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) | 2026-12-22 17:42 UTC |
-| **ACTU** | news | The Hacker News | [New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) | 2026-12-22 17:31 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html) | 2026-12-22 14:53 UTC |
-| **CRITIQUE** | vuln | CISA KEV | [ServiceNow ServiceNow AI Platform (CVE-2026-138442) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) | 2026-12-22 |
-| **CRITIQUE** | vuln | CISA KEV | [Apple iOS and iPadOS (CVE-2026-145459) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) | 2026-12-22 |
-| **HAUTE** | cloud | Cloudflare Status | [Panne Cloudflare Status (investigating) : Cloudflare Email Sending Setup Issues](https://www.cloudflarestatus.com/incidents/ajr2y78eq34b) | 2026-12-22 21:02 UTC |
+| **ACTU** | news | IT-Connect | [RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic](https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/) | 2026-12-23 05:00 UTC |
+| **ACTU** | news | IT-Connect | [DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel](https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/) | 2026-12-23 04:25 UTC |
+| **ACTU** | news | IT-Connect | [Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)](https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/) | 2026-12-22 23:15 UTC |
+| **ACTU CLÉ** | news | IT-Connect | [CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque](https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/) | 2026-12-22 21:59 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/) | 2026-12-23 10:40 UTC |
+| **ACTU CLÉ** | news | BleepingComputer | [ServiceNow warns of AI Platform zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/) | 2026-12-23 09:34 UTC |
+| **ACTU** | news | BleepingComputer | [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/) | 2026-12-23 08:30 UTC |
+| **ACTU** | news | BleepingComputer | [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/) | 2026-12-22 22:32 UTC |
+| **ACTU** | news | The Hacker News | [Why Helpdesk Verification Has to Work Both Ways](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html) | 2026-12-23 11:43 UTC |
+| **ACTU** | news | The Hacker News | [Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html) | 2026-12-23 11:41 UTC |
+| **ACTU** | news | The Hacker News | [Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html) | 2026-12-23 10:00 UTC |
+| **ACTU** | news | The Hacker News | [Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html) | 2026-12-23 08:06 UTC |
