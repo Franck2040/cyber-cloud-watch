@@ -1,21 +1,20 @@
-# Journal Cyber & Cloud (2026-12-29 22:35 UTC)
+# Journal Cyber & Cloud (2026-12-30 13:00 UTC)
 
-Mode : `all` | Sujets retenus : **15**
+Mode : `all` | Sujets retenus : **14**
 
 | Niveau | Type | Source | Sujet | Date |
 | :--- | :--- | :--- | :--- | :--- |
-| **ACTU** | news | IT-Connect | [BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu](https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/) | 2026-12-29 22:00 UTC |
-| **ACTU** | news | IT-Connect | [GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020](https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/) | 2026-12-29 20:48 UTC |
-| **ACTU** | news | IT-Connect | [Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël](https://www.it-connect.fr/google-vol-code-gemini-4/) | 2026-12-29 20:06 UTC |
-| **ACTU CLÉ** | news | IT-Connect | [Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets](https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/) | 2026-12-29 15:16 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/) | 2026-12-29 20:36 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/) | 2026-12-29 19:17 UTC |
-| **ACTU CLÉ** | news | BleepingComputer | [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) | 2026-12-29 16:32 UTC |
-| **ACTU** | news | BleepingComputer | [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/) | 2026-12-29 15:00 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) | 2026-12-29 16:11 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html) | 2026-12-29 16:07 UTC |
-| **ACTU CLÉ** | news | The Hacker News | [mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server](https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html) | 2026-12-29 03:01 UTC |
-| **CRITIQUE** | vuln | CISA KEV | [Validator Nu.Validator (CVE-2026-161211) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | 2026-12-29 |
-| **CRITIQUE** | vuln | CISA KEV | [pluginsGLPI GenericObject (CVE-2026-52728) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | 2026-12-29 |
-| **CRITIQUE** | vuln | CISA KEV | [GLPI Project / Teclib GLPI (CVE-2020-15175) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | 2026-12-29 |
-| **CRITIQUE** | vuln | CISA KEV | [CAREL boss Supervisors (CVE-2026-149358) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | 2026-12-29 |
+| **ACTU** | news | IT-Connect | [ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers](https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/) | 2026-12-30 06:00 UTC |
+| **ACTU** | news | IT-Connect | [QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)](https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/) | 2026-12-30 05:00 UTC |
+| **ACTU** | news | IT-Connect | [PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA](https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/) | 2026-12-29 23:32 UTC |
+| **ACTU** | news | BleepingComputer | [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/) | 2026-12-30 12:51 UTC |
+| **ACTU** | news | BleepingComputer | [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/) | 2026-12-30 09:16 UTC |
+| **ACTU** | news | BleepingComputer | [New BunkerBuster Linux kernel flaw lets attackers bypass firewalls](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/) | 2026-12-30 08:14 UTC |
+| **ACTU CLÉ** | news | The Hacker News | [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) | 2026-12-30 11:42 UTC |
+| **ACTU** | news | The Hacker News | [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) | 2026-12-30 07:57 UTC |
+| **ACTU** | news | The Hacker News | [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html) | 2026-12-30 05:18 UTC |
+| **ACTU** | news | The Hacker News | [Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) | 2026-12-30 02:38 UTC |
+| **CRITIQUE** | vuln | CISA KEV | [Six Apart Movable Type (CVE-2026-139968) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | 2026-12-28 |
+| **CRITIQUE** | vuln | CISA KEV | [Rocket Software Rocket Terminal Emulator (CVE-2026-155261) : faille activement exploitée](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | 2026-12-28 |
+| **HAUTE** | cloud | GitHub Status | [Panne GitHub Status (investigating) : Delays in Actions runner group updates](https://stspg.io/hzv1n1cjyqfg) | 2026-12-30 12:44 UTC |
+| **HAUTE** | cloud | Cloudflare Status | [Panne Cloudflare Status (identified) : Network Interconnect issues in Phoenix](https://www.cloudflarestatus.com/incidents/0cff0oosv7m5) | 2026-12-30 10:01 UTC |
