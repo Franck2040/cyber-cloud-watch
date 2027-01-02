@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2027-01-01T22:33:29Z",
-  "count": 979,
+  "last_run_utc": "2027-01-02T12:30:21Z",
+  "count": 982,
   "seen_ids": [
     "certfr-avis-b3619da91f086d7f",
     "cisa-kev-0f9d79c9d82bd432",
@@ -980,6 +980,9 @@
     "cloudflare-status-92075c13cbfe9639",
     "it-connect-secu-1ff8c0bb426c2ae3",
     "it-connect-secu-52199b171859d1e7",
-    "it-connect-secu-5abb5c6e7fdea169"
+    "it-connect-secu-5abb5c6e7fdea169",
+    "it-connect-secu-cf53f1845cc99c1d",
+    "it-connect-secu-baea80f17a1ddc9c",
+    "thehackernews-f2b1b52a289dd37c"
   ]
 }
